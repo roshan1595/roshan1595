@@ -4,9 +4,12 @@ on:
   schedule:
     # Runs every 6 hours
     - cron: '0 */6 * * *'
-  workflow_dispatch:
+  workflow_dispatch:  # Allows manual triggering
   push:
     branches: [ main ]
+    paths:
+      - 'scripts/**'
+      - '.github/workflows/update-stats.yml'
 
 permissions:
   contents: write
@@ -54,7 +57,3 @@ jobs:
         commit_author: GitHub Actions <actions@github.com>
       env:
         GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        
-    - name: Get current date
-      id: date
-      run: echo "date=$(date)" >> $GITHUB_OUTPUT
