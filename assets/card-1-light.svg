@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="150" viewBox="0 0 580 150">
+<rect x="1" y="1" width="578" height="148" rx="16" fill="#f6f8fa" stroke="#d0d7de"/>
+<rect x="1" y="1" width="8" height="148" rx="4" fill="#14b8a6"/>
+<circle cx="58" cy="52" r="27" fill="#14b8a6" opacity="0.18"/><text x="58" y="60" text-anchor="middle" font-family="Segoe UI,Arial" font-size="19" font-weight="800" fill="#14b8a6">tc</text>
+<text x="102" y="50" font-family="Segoe UI,Arial" font-size="25" font-weight="800" fill="#1f2328">typedcaps</text>
+<text x="545" y="50" text-anchor="end" font-family="Segoe UI,Arial" font-size="16" fill="#59636e">Rust</text>
+<text x="102" y="86" font-family="Segoe UI,Arial" font-size="18" fill="#1f2328">Typed capabilities for regular Rust</text>
+<text x="102" y="116" font-family="Segoe UI,Arial" font-size="16" fill="#59636e">declare what a function needs, prove what it does</text></svg>
