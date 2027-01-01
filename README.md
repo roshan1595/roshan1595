@@ -47,15 +47,19 @@ and honest about what they do.
 ## GitHub
 
 <div align="center">
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=roshan1595&show_icons=true&hide_border=true&title_color=0f766e&icon_color=14b8a6&text_color=59636e&bg_color=00000000" alt="GitHub stats"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=roshan1595&layout=compact&hide_border=true&title_color=0f766e&text_color=59636e&bg_color=00000000" alt="Top languages"/>
+<img height="165" src="https://github-readme-stats-eight-theta.vercel.app/api?username=roshan1595&show_icons=true&hide_border=true&title_color=0f766e&icon_color=14b8a6&text_color=8b949e&bg_color=00000000" alt="GitHub stats"/>
+<img height="165" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=roshan1595&layout=compact&hide_border=true&title_color=0f766e&text_color=8b949e&bg_color=00000000" alt="Top languages"/>
 </div>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=roshan1595&hide_border=true&color=0f766e&line=14b8a6&point=38bdf8&area=true&area_color=99f6e4" alt="Contribution activity"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=roshan1595&hide_border=true&bg_color=0d1117&color=14b8a6&line=14b8a6&point=38bdf8&area=true&area_color=134e4a">
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=roshan1595&hide_border=true&bg_color=ffffff&color=0f766e&line=14b8a6&point=0284c7&area=true&area_color=99f6e4">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=roshan1595&hide_border=true&bg_color=0d1117&color=14b8a6&line=14b8a6&point=38bdf8&area=true&area_color=134e4a" alt="Contribution activity"/>
+</picture>
 
 ## Links
 
-- CrabbyFiles: https://crabbyfiles.com?utm_source=github&utm_medium=profile&utm_campaign=personal&utm_content=links
-- typedcaps: https://typedcaps.crabbyfiles.com?utm_source=github&utm_medium=profile&utm_campaign=personal&utm_content=typedcaps
+- [CrabbyFiles](https://crabbyfiles.com?utm_source=github&utm_medium=profile&utm_campaign=personal&utm_content=links) — pure-Rust desktop app suite
+- [typedcaps](https://typedcaps.crabbyfiles.com?utm_source=github&utm_medium=profile&utm_campaign=personal&utm_content=typedcaps) — typed capabilities for regular Rust
 
 Both open-source projects are MIT; contributions welcome.
