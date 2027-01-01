@@ -5,7 +5,7 @@ Power BI, Tableau, and Snowflake, and I like tools that stay fast
 and honest about what they do.
 
 - Data / BI Analyst since 2024
-- MS in Business Analytics, University of Scranton (2025)
+- MS in Business Analytics (2025)
 - Stack: SQL, Python, Power BI, Tableau, Excel / Power Query,
   Snowflake, AWS Redshift / S3, Azure Data Factory, R
 
@@ -28,6 +28,5 @@ it does. Both MIT, contributions welcome.
 
 ## Links
 
-- LinkedIn: https://www.linkedin.com/in/roshan1595
 - CrabbyFiles: https://crabbyfiles.com?utm_source=github&utm_medium=profile&utm_campaign=personal&utm_content=links
 - typedcaps: https://typedcaps.crabbyfiles.com?utm_source=github&utm_medium=profile&utm_campaign=personal&utm_content=typedcaps
