@@ -1,32 +1,61 @@
-# Roshan Kumar Singh
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.png">
+  <img alt="Roshan Kumar Singh — Data / BI Analyst" src="assets/banner-light.png" width="100%">
+</picture>
 
-Data / BI Analyst. I build reporting and analytics on SQL, Python,
-Power BI, Tableau, and Snowflake, and I like tools that stay fast
+<div align="center">
+
+<img src="https://cdn.simpleicons.org/python/3776AB" width="34" height="34" alt="Python" title="Python"/>
+<img src="https://cdn.simpleicons.org/postgresql/4169E1" width="34" height="34" alt="SQL" title="SQL"/>
+<img src="https://cdn.simpleicons.org/r/276DC3" width="34" height="34" alt="R" title="R"/>
+<img src="https://cdn.simpleicons.org/pandas/150458" width="34" height="34" alt="Pandas" title="Pandas"/>
+<img src="https://cdn.simpleicons.org/snowflake/29B5E8" width="34" height="34" alt="Snowflake" title="Snowflake"/>
+<img src="https://cdn.simpleicons.org/rust/DEA584" width="34" height="34" alt="Rust" title="Rust"/>
+<img src="https://cdn.simpleicons.org/streamlit/FF4B4B" width="34" height="34" alt="Streamlit" title="Streamlit"/>
+<img src="https://cdn.simpleicons.org/plotly/3F4F75" width="34" height="34" alt="Plotly" title="Plotly"/>
+<img src="https://cdn.simpleicons.org/linux/FCC624" width="34" height="34" alt="Linux" title="Linux"/>
+<img src="https://cdn.simpleicons.org/git/F05032" width="34" height="34" alt="Git" title="Git"/>
+<img src="https://cdn.simpleicons.org/docker/2496ED" width="34" height="34" alt="Docker" title="Docker"/>
+<img src="https://cdn.simpleicons.org/github/181717" width="34" height="34" alt="GitHub" title="GitHub"/>
+
+</div>
+
+Data / BI Analyst since 2024. MS in Business Analytics (2025).
+I build reporting and analytics, and I like tools that stay fast
 and honest about what they do.
 
-- Data / BI Analyst since 2024
-- MS in Business Analytics (2025)
-- Stack: SQL, Python, Power BI, Tableau, Excel / Power Query,
-  Snowflake, AWS Redshift / S3, Azure Data Factory, R
+## Building
 
-## Selected work
+<table>
+<tr>
+<td width="50%"><a href="https://crabbyfiles.com?utm_source=github&utm_medium=profile&utm_campaign=personal&utm_content=card"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-0-dark.svg"><img src="assets/card-0-light.svg" alt="CrabbyFiles" width="100%"></picture></a></td>
+<td width="50%"><a href="https://github.com/crabbyfiles/typedcaps"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-1-dark.svg"><img src="assets/card-1-light.svg" alt="typedcaps" width="100%"></picture></a></td>
+</tr>
+<tr>
+<td width="50%"><a href="https://github.com/roshan1595/termux-virtual-memory"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-2-dark.svg"><img src="assets/card-2-light.svg" alt="termux-virtual-memory" width="100%"></picture></a></td>
+<td width="50%"><a href="https://github.com/roshan1595/weather-data-analysis-dashboard"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-3-dark.svg"><img src="assets/card-3-light.svg" alt="weather-data-analysis-dashboard" width="100%"></picture></a></td>
+</tr>
+</table>
 
-- [termux-virtual-memory](https://github.com/roshan1595/termux-virtual-memory) —
-  virtual memory management for Termux/PRoot environments: configurable
-  pool sizes, real-time monitoring, automatic optimization.
-- [weather-data-analysis-dashboard](https://github.com/roshan1595/weather-data-analysis-dashboard) —
-  interactive weather analytics dashboard in Python (Streamlit, Altair).
+## Stack
 
-## Hobby open source
+| Data | BI | Platforms | Building |
+|---|---|---|---|
+| SQL · Python · R · Excel / Power Query | Power BI · Tableau | Snowflake · AWS Redshift / S3 · Azure Data Factory | Rust · Streamlit |
 
-Outside work I build [CrabbyFiles](https://crabbyfiles.com?utm_source=github&utm_medium=profile&utm_campaign=personal&utm_content=home),
-a pure-Rust desktop app suite with its own UI engine (no C, no
-frameworks, no webview, no telemetry), and
-[typedcaps](https://github.com/crabbyfiles/typedcaps), a Rust crate
-for typed capabilities: declare what a function needs, prove what
-it does. Both MIT, contributions welcome.
+## GitHub
+
+<div align="center">
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=roshan1595&show_icons=true&hide_border=true&title_color=0f766e&icon_color=14b8a6&text_color=59636e&bg_color=00000000" alt="GitHub stats"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=roshan1595&layout=compact&hide_border=true&title_color=0f766e&text_color=59636e&bg_color=00000000" alt="Top languages"/>
+</div>
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=roshan1595&hide_border=true&color=0f766e&line=14b8a6&point=38bdf8&area=true&area_color=99f6e4" alt="Contribution activity"/>
 
 ## Links
 
 - CrabbyFiles: https://crabbyfiles.com?utm_source=github&utm_medium=profile&utm_campaign=personal&utm_content=links
 - typedcaps: https://typedcaps.crabbyfiles.com?utm_source=github&utm_medium=profile&utm_campaign=personal&utm_content=typedcaps
+
+Both open-source projects are MIT; contributions welcome.
